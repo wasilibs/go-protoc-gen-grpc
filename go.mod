@@ -8,5 +8,5 @@ require github.com/stretchr/testify v1.12.1 // indirect
 
 require (
 	github.com/wasilibs/wazero-helpers v0.0.0-20250123031827-cd30c44769bb
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
